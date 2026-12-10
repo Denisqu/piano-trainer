@@ -1,0 +1,22 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Node & Frontend
+node_modules/
+application/dist/
+application/coverage/
+application/playwright-report/
+application/test-results/
+application/.vite/
+
+# Logs & Environment
+*.log
+npm-debug.log*
+.env
+.env.local
+.env.*.local
